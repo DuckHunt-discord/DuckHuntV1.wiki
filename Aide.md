@@ -23,6 +23,8 @@ N°1 Ajoute une balle a votre arme (7 exp)
 
 N°2 Ajoute un chargeur à votre réserve (13 exp)
 
+N°5 Rachat d'arme confisquée (40 exp)
+
 N°17 Sabote l'arme de <argument> (14 exp)
 
 N°20 Appeau : attire un canard dans les 10 prochaines minutes. (8 exp)
