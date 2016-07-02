@@ -17,6 +17,36 @@ Le but du jeu est de tuer les canards dès que vous les voyez ! C'est un peu un 
 
 !aide Affiche l'aide
 
+!ping Vérifie si le bot est connecté
+
+
+
+###Commandes admin serveur:
+!claimserver Vous définit comme administrateur du serveur
+
+!addchannel Ajoute la channel courante a la liste des channels ou le bot est actif
+
+!coin Fait apparaitre un canard
+
+!info Affiche des informations sur le channel en cours
+
+!set Change les préférences du bot pour le serveur
+
+!duckplanning Permet de voir les temps avant les prochains canards et les canards déjà passés. Les canards à venir ont des nombres négatifs
+
+!dearm Confisque une arme. Elle ne sera PAS rendue a l'armurerie
+
+!rearm Rends son arme à une personne désarmée
+
+!giveexp Donne de l'experience à un joueur. Accepte les nombres négatifs.
+
+!purgemessages Supprime les derniers messages de la channel, afin de la rendre blanche comme neige (max. 500 messages)
+
+###Commandes admins globaux:
+!giveback Donne aux joueurs leurs armes et des chargeurs, comme à minuit !
+
+!nextduck Envoie par MP le temps avant l'apparition et la channel du prochain canard
+
 
 ###Liste des items dans le shop:
 
@@ -33,24 +63,6 @@ N°20 Appeau : attire un canard dans les 10 prochaines minutes. (8 exp)
 N°22 Détecteur de canards : vous avertit lorsque le prochain canard apparait sur le channel (5 exp)
 
 N°23 Invoque un canard mécanique (faux canard), 75 secondes aprés la commande sur le chan (50 exp)
-
-###Commandes admin serveur:
-!claimserver Vous définit comme administrateur du serveur
-
-!addchannel Ajoute la channel courante a la liste des channels ou le bot est actif
-
-!coin Fait apparaitre un canard
-
-!info Affiche des informations sur le channel en cours
-
-!set Change les préférences du bot pour le serveur
-
-
-###Commandes admins globaux:
-!giveback Donne aux joueurs leurs armes et des chargeurs, comme à minuit !
-
-!nextduck Envoie par MP le temps avant l'apparition et la channel du prochain canard
-
 
 ##Comment inviter le bot sur mon serveur:
 
