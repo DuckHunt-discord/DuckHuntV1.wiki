@@ -58,11 +58,15 @@ N°1 Ajoute une balle a votre arme (7 exp)
 
 N°2 Ajoute un chargeur à votre réserve (13 exp)
 
+N°3 Munitions AP qui doublent vos dégâts pour 1 journée (15 exp)
+
+N°4 Munitions Explosives qui triplent vos dégâts pour 1 journée (25 exp)
+
 N°5 Rachat d'arme confisquée (40 exp)
 
-N°12 Achat de vêtements de rechange qui annulent l'effet du seau d'eau
+N°12 Achat de vêtements de rechange qui annulent l'effet du seau d'eau (7 exp)
 
-N°16 Seau d'eau, empêche \<argument\> de chasser avec des vêtements mouillés pour 1 heure
+N°16 Seau d'eau, empêche \<argument\> de chasser avec des vêtements mouillés pour 1 heure (10 exp)
 
 N°17 Sabote l'arme de \<argument\> (14 exp)
 
@@ -144,11 +148,15 @@ N°1 Add a bullet to your weapon (7 exp)
 
 N°2 Add a charger to your weapon (13 exp)
 
+N°3 AP Ammo to double your damage (15 exp)
+
+N°4 Exploding Ammo that triple your damage (25 exp)
+
 N°5 Buy back your confiscated weapon (40 exp)
 
-N°12 Buy some new clothes to stop the water bucket effect
+N°12 Buy some new clothes to stop the water bucket effect (7 exp)
 
-N°16 Water bucket, stops \<argument\> from hunting for 1 hour
+N°16 Water bucket, stops \<argument\> from hunting for 1 hour (10 exp)
 
 N°17 Sabotage \<argument\> weapon (14 exp)
 
