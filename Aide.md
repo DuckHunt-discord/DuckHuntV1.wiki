@@ -60,6 +60,10 @@ N°2 Ajoute un chargeur à votre réserve (13 exp)
 
 N°5 Rachat d'arme confisquée (40 exp)
 
+N°12 Achat de vêtements de rechange qui annulent l'effet du seau d'eau
+
+N°16 Seau d'eau, empêche \<argument\> de chasser avec des vêtements mouillés pour 1 heure
+
 N°17 Sabote l'arme de \<argument\> (14 exp)
 
 N°20 Appeau : attire un canard dans les 10 prochaines minutes. (8 exp)
@@ -141,6 +145,10 @@ N°1 Add a bullet to your weapon (7 exp)
 N°2 Add a charger to your weapon (13 exp)
 
 N°5 Buy back your confiscated weapon (40 exp)
+
+N°12 Buy some new clothes to stop the water bucket effect
+
+N°16 Water bucket, stops \<argument\> from hunting for 1 hour
 
 N°17 Sabotage \<argument\> weapon (14 exp)
 
