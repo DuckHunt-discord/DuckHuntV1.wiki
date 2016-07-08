@@ -89,6 +89,11 @@ Puis sélectionnez les permissions suivantes :
 - Se connecter
 - Envoyer des messages TTS
 
+Dans n'importe quel channel, tapez !claimserver.
+Puis, une fois les channels ou vous souhaitez activez le bpt définits, allez dans chacun d'eux taper !addchannel.
+Réglez les préférences avec !set
+C'est tout ;)
+
 Pour le support du bot, rejoignez notre discord > https://discord.gg/2BksEkV, ou envoyez une issue sur github > https://github.com/DuckHunt-discord/DuckHunt-Discord/issues
 # English version
 
