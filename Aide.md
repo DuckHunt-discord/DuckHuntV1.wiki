@@ -90,7 +90,7 @@ Puis sélectionnez les permissions suivantes :
 - Envoyer des messages TTS
 
 Dans n'importe quel channel, tapez !claimserver.
-Puis, une fois les channels ou vous souhaitez activez le bpt définits, allez dans chacun d'eux taper !addchannel.
+Puis, une fois les channels ou vous souhaitez activez le bot définits, allez dans chacun d'eux taper !addchannel.
 Réglez les préférences avec !set
 C'est tout ;)
 
