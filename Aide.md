@@ -95,95 +95,95 @@ Réglez les préférences avec !set
 C'est tout ;)
 
 Pour le support du bot, rejoignez notre discord > https://discord.gg/2BksEkV, ou envoyez une issue sur github > https://github.com/DuckHunt-discord/DuckHunt-Discord/issues
-# English version
+English version
 
-#Aide pour DuckHunt :
-The goal of this game is to shoot ducks as fast as possible after they appear. It's like an FPS, but for Discord !
+#Help for DuckHunt :
 
-## Available commands follow :
+The goal of this game is to shoot the ducks as soon as they appear. It's like an FPS, but for Discord!
 
-###Player commands
+Available commands follow:
 
-!bang      This is to try to kill a duck. Dont shot when there are no ducks, or you'll loose experience !
+##Player commands
 
-!reload    Reload or unstuck your weapon
+!bang To (try to) kill a duck. Don't shoot when there are no ducks, otherwise...
 
-!duckstats Show your DuckHunt Statistics
+!reload Reloads or unsticks your weapon
 
-!shop [ITEM N°] \<argument\> Allow you to buy items for exp points
+!duckstats Displays your DuckHunt statistics
 
-!top \<Nombre de joueurs maxi\> Show the best scores table
+!shop [ITEM #] <argument> Allows you to buy items for exp points
 
-!aide Shows the help message (Usually a link to this page)
+!top <max number of players> Displays the high scores
 
-!ping Ping the bot
+!help Shows the help message (Usually a link to this page)
 
+!ping Pings the bot to see if it is connected
 
+##Server Admin Commands:
 
-###Commandes admin serveur:
-!claimserver Makes you a server administrator
+!claimserver Labels you as server administrator
 
-!addchannel Add the channel you are messaging in to the list of active channels. It will enable the bot in the channel
+!addchannel Adds the channel you are messaging in to the list of active channels. It will enable the bot in the channel.  
 
-!coin Spawn a duck
+!coin Spawns a duck
 
-!info Shows information about the current channel
+!info Displays information about the current channel
 
-!set Changes settings at the server level
+!set Changes bot settings for the current server
 
-!duckplanning Table with all ducks in the planification today. Duck to follow are prefixed by a minus sign. Times are in minutes.
+!duckplanning Displays a schedule showing when the previous ducks appeared and when the next ducks will appear. Negative values indicate ducks that have yet to appear. Times are in minutes.
 
-!dearm [player] Take a weapon from someone (ban from the bot). The weapon will NOT be given back. See !rearm
+!dearm [player] Takes a weapon from someone (bans them from using the bot). The weapon will NOT be given back. See !rearm
 
-!rearm [player] Give a dearmed player his weapon back. It's a dé-ban from the bot.
+!rearm [player] Gives a dearmed player his weapon back (unbans them).
 
-!giveexp Give or take exp points from a player. To take, use the minus sign before the number.
+!giveexp Gives a player a certain amount of exp points.  Use a negative value to steal exp points from a player.
 
 !purgemessages Delete all messages from the channel (max. 500 messages)
 
-###Commandes admins globaux:
+##Global Admin Commands:
+
 !giveback Give back everything, from chargers to weapons (except to dearmed people)
 
 !nextduck Send using private messages the next duck to spawn in every channel.
 
-
-###Liste des items dans le shop:
+##List of Shop Items:
 
 N°1 Add a bullet to your weapon (7 exp)
 
 N°2 Add a charger to your weapon (13 exp)
 
-N°3 AP Ammo to double your damage (15 exp)
+N°3 AP Ammo: doubles your damage for one day (15 exp)
 
-N°4 Exploding Ammo that triple your damage (25 exp)
+N°4 Exploding Ammo: triples your damage for one day (25 exp)
 
 N°5 Buy back your confiscated weapon (40 exp)
 
-N°12 Buy some new clothes to stop the water bucket effect (7 exp)
+N°12 Buy some new clothes: nullifies the water bucket effect (7 exp)
 
-N°16 Water bucket, stops \<argument\> from hunting for 1 hour (10 exp)
+N°16 Water bucket: wets the clothes of <argument>, stopping them from hunting for 1 hour (10 exp)
 
-N°17 Sabotage \<argument\> weapon (14 exp)
+N°17 Sabotage the weapon of <argument> (14 exp)
 
-N°20 Decoy : will attract a duck in the next 10 minutes (8 exp)
+N°20 Decoy: attracts a duck in the next 10 minutes (8 exp)
 
-N°22 Ducks detector : will PM you when a new duck spawn. Single time use. (5 exp)
+N°22 Duck detector: will PM you when the next duck spawns on the current channel. Single time use. (5 exp)
 
-N°23 Create a mechanical duck (fake one), 75 seconds after the command (50 exp)
+N°23 Create a mechanical (fake) duck 75 seconds after the command is used (50 exp)
 
 ##OMG I LOVE IT ! How to get DuckHunt on my server:
 
-Go to this link : https://discordapp.com/oauth2/authorize?&client_id=187636051135823872&scope=bot&permissions=-1
-Then select the folllowing permissions :
-- Nickname change
-- Read messsages
-- Send messages
-- Manage messages
-- Add links
-- Mention @everyone
-- Connect
-- Send TTS messages
+Go to this link : https://discordapp.com/oauth2/authorize?&client_id=187636051135823872&scope=bot&permissions=-1 Then select the folllowing permissions :
 
-You might want to !claimserver, !addchannel, and !set lang en ;)
+Change Nickname
+Send messages
+Manage messages
+Mention Everyone
+Read messsages
+Send TTS messages
+Embed Links
+Connect
+
+Type !claimserver in any channel to confirm. Type !addchannel in each channel where you want the bot to be enabled.  You only need to type this once per channel.  You can set the language with !set lang en if you wish.  
 
 For the bot support, join our discord > https://discord.gg/2BksEkV, or open an issue on GitHub > https://github.com/DuckHunt-discord/DuckHunt-Discord/issues
