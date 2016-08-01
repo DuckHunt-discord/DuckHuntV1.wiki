@@ -111,9 +111,9 @@ Available commands follow:
 
 !duckstats Displays your DuckHunt statistics
 
-!shop [ITEM #] <argument> Allows you to buy items for exp points
+!shop [ITEM #] \<argument\> Allows you to buy items for exp points
 
-!top <max number of players> Displays the high scores
+!top \<max number of players\> Displays the high scores
 
 !help Shows the help message (Usually a link to this page)
 
@@ -161,9 +161,9 @@ N°5 Buy back your confiscated weapon (40 exp)
 
 N°12 Buy some new clothes: nullifies the water bucket effect (7 exp)
 
-N°16 Water bucket: wets the clothes of <argument>, stopping them from hunting for 1 hour (10 exp)
+N°16 Water bucket: wets the clothes of \<argument\>, stopping them from hunting for 1 hour (10 exp)
 
-N°17 Sabotage the weapon of <argument> (14 exp)
+N°17 Sabotage the weapon of \<argument\> (14 exp)
 
 N°20 Decoy: attracts a duck in the next 10 minutes (8 exp)
 
