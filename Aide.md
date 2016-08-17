@@ -64,11 +64,15 @@ N°4 Munitions Explosives qui triplent vos dégâts pour 1 journée (25 exp)
 
 N°5 Rachat d'arme confisquée (40 exp)
 
+N°6 Achat de graisse pour réduire l'enrayement de l'arme de 50% (8 exp)
+
 N°12 Achat de vêtements de rechange qui annulent l'effet du seau d'eau (7 exp)
 
 N°16 Seau d'eau, empêche \<argument\> de chasser avec des vêtements mouillés pour 1 heure (10 exp)
 
 N°17 Sabote l'arme de \<argument\> (14 exp)
+
+N°18 Vous donne de l'exp a chaque mort, pendant 1 semaine, le nombre étant le nuiveau du tueur /2 (10 exp)
 
 N°20 Appeau : attire un canard dans les 10 prochaines minutes. (8 exp)
 
