@@ -175,6 +175,48 @@ N°22 Duck detector: will PM you when the next duck spawns on the current channe
 
 N°23 Create a mechanical (fake) duck 75 seconds after the command is used (50 exp)
 
+## Explanation of !set settings :
+
+SCactif > Enable Super Ducks (True/False)
+
+SCchance > Chance for a duck spawned to be a super duck
+
+SClevelmultiplier > Exp multiplier for super ducks
+
+SCviemax > Maximum number of shots to kill a super duck
+
+SCviemin > Minimum number of shots to kill a super duck
+
+canardsJours > number of ducks per day
+
+deleteCommands > If the bot should delete commands entered to prevent spam [won't work on your server, I haven't quite figured how to do it with 2FA)
+
+duckChanceLeave > Chance for duck to leave after a missed shot
+
+duckLeaves > if the ducks can leave after a missed shot
+
+expParCanard > exp awarded by duck
+
+findObjects > Can hunters find some useless objects in the wood ?
+
+global > Mark the server as global, will have every channel share the same scores. Chanel scores won't be deleted, but everybody will restart from scratch
+
+lagOnBang > Thime before the bot edit the BANG message to show the result of a shot
+
+lang > Lang used by the bot (en/fr)
+
+malusFauxCanards > When a player post a fake duck (write the duck message), should he be punished (experimental)
+
+pmMostMessages >Should the bot respond by PM for non essentilals commands to prevent spam (!reload, !duckstats...)
+
+randomCanard > Randomize the duck text
+
+tempsAttente > time in seconds before a duck fly away
+trefleMax > Max exp awarded (by duck) with the 4 leaf clover
+
+trefleMin > Min exp awarded (by duck) with the 4 leaf clover
+
+
 ##OMG I LOVE IT ! How to get DuckHunt on my server:
 
 Go to this link : https://discordapp.com/oauth2/authorize?&client_id=187636051135823872&scope=bot&permissions=-1 Then select the folllowing permissions :
