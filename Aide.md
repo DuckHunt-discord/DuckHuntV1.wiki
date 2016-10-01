@@ -30,6 +30,8 @@ Le but du jeu est de tuer les canards dès que vous les voyez ! C'est un peu un 
 
 !addchannel Ajoute la channel courante a la liste des channels ou le bot est actif
 
+!delchannel Supprime la channel courante de la liste des channels ou le bot est actif
+
 !coin Fait apparaitre un canard
 
 !info Affiche des informations sur le channel en cours
