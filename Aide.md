@@ -54,34 +54,6 @@ Le but du jeu est de tuer les canards dès que vous les voyez ! C'est un peu un 
 !nextduck Envoie par MP le temps avant l'apparition et la channel du prochain canard
 
 
-###Liste des items dans le shop:
-
-N°1 Ajoute une balle a votre arme (7 exp)
-
-N°2 Ajoute un chargeur à votre réserve (13 exp)
-
-N°3 Munitions AP qui doublent vos dégâts pour 1 journée (15 exp)
-
-N°4 Munitions Explosives qui triplent vos dégâts pour 1 journée (25 exp)
-
-N°5 Rachat d'arme confisquée (40 exp)
-
-N°6 Achat de graisse pour réduire l'enrayement de l'arme de 50% (8 exp)
-
-N°12 Achat de vêtements de rechange qui annulent l'effet du seau d'eau (7 exp)
-
-N°16 Seau d'eau, empêche \<argument\> de chasser avec des vêtements mouillés pour 1 heure (10 exp)
-
-N°17 Sabote l'arme de \<argument\> (14 exp)
-
-N°18 Vous donne de l'exp a chaque mort, pendant 1 semaine, le nombre étant le nuiveau du tueur /2 (10 exp)
-
-N°20 Appeau : attire un canard dans les 10 prochaines minutes. (8 exp)
-
-N°22 Détecteur de canards : vous avertit lorsque le prochain canard apparait sur le channel (5 exp)
-
-N°23 Invoque un canard mécanique (faux canard), 75 secondes aprés la commande sur le chan (50 exp)
-
 ##Comment inviter le bot sur mon serveur:
 
 Allez sur ce lien : https://discordapp.com/oauth2/authorize?&client_id=187636051135823872&scope=bot&permissions=-1
@@ -152,30 +124,6 @@ Available commands follow:
 !giveback Give back everything, from chargers to weapons (except to dearmed people)
 
 !nextduck Send using private messages the next duck to spawn in every channel.
-
-##List of Shop Items:
-
-N°1 Add a bullet to your weapon (7 exp)
-
-N°2 Add a charger to your weapon (13 exp)
-
-N°3 AP Ammo: doubles your damage for one day (15 exp)
-
-N°4 Exploding Ammo: triples your damage for one day (25 exp)
-
-N°5 Buy back your confiscated weapon (40 exp)
-
-N°12 Buy some new clothes: nullifies the water bucket effect (7 exp)
-
-N°16 Water bucket: wets the clothes of \<argument\>, stopping them from hunting for 1 hour (10 exp)
-
-N°17 Sabotage the weapon of \<argument\> (14 exp)
-
-N°20 Decoy: attracts a duck in the next 10 minutes (8 exp)
-
-N°22 Duck detector: will PM you when the next duck spawns on the current channel. Single time use. (5 exp)
-
-N°23 Create a mechanical (fake) duck 75 seconds after the command is used (50 exp)
 
 ## Explanation of !set settings :
 
