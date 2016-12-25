@@ -1,6 +1,7 @@
 #Version Française
 (English version below)
 
+# !!! PAS A JOUR !!!! Voir https://api-d.com/duckhunt/index.php/Accueil
 
 #Aide pour DuckHunt :
 Le but du jeu est de tuer les canards dès que vous les voyez ! C'est un peu un fps, mais pour discord :°)
@@ -74,6 +75,8 @@ C'est tout ;)
 
 Pour le support du bot, rejoignez notre discord > https://discord.gg/2BksEkV, ou envoyez une issue sur github > https://github.com/DuckHunt-discord/DuckHunt-Discord/issues
 English version
+
+# !!! DEPRECATED !!!! See https://api-d.com/duckhunt/index.php/Accueil/en
 
 #Help for DuckHunt :
 
